@@ -5,6 +5,10 @@
   <img src="brand/assets/github-banner.svg" alt="Enrique Flores · Software Developer · Product & Systems · Crohnoz Labs" width="100%" />
 </picture>
 
+**Full-Stack Software Engineer · Backend Python · IA aplicada**
+
+**En Chile · Disponible para reubicación en Japón y China · Busco patrocinio laboral y de visado**
+
 <br/><br/>
 
 <a href="evidence/fdr.md"><img src="brand/assets/cta-fdr-case.svg" width="280" alt="Abrir caso de ingeniería FDR" /></a>
@@ -13,7 +17,7 @@
 
 <br/><br/>
 
-**[English](README.md) · Español · [中文](README.zh-CN.md)**
+**[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · Español**
 
 [LinkedIn](https://www.linkedin.com/in/prog-eflores) · [Crohnoz Labs](https://crohnozlabs.cl) · [Perfil profesional](https://crohnozlabs.cl/enrique-flores) · [Evidencia pública](evidence/README.md)
 
@@ -29,10 +33,12 @@
 
 `Python` · `Django / DRF` · `PostgreSQL` · `React` · `REST APIs` · `Docker` · `Linux` · `CI/CD` · `pytest` · `RBAC` · `Automatización` · `IA aplicada`
 
-- **Roles objetivo:** Python Backend Engineer, Django Developer, Full Stack Engineer, Software Engineer y Automation Engineer.
+- **Roles objetivo:** Full-Stack Software Engineer, Python Backend Engineer, Django Developer, Software Engineer e ingeniero de IA aplicada y automatización.
+- **Trayectoria de desarrollo:** actividad documentada en GitHub desde julio de 2023, incluyendo formación inicial, proyectos independientes e ingeniería de producto. Los casos públicos muestran trabajo implementado; la experiencia profesional remunerada se presenta por separado.
 - **Perfil de entrega:** requerimientos → modelado de dominio → implementación → pruebas → despliegue → operación.
 - **Experiencia aplicada:** sistemas reales en salud, comercio, flujos de sector público e infraestructura.
-- **Disponibilidad:** abierto a oportunidades de ingeniería de software remotas y en Chile.
+- **Disponibilidad internacional:** Japón y China son mis destinos prioritarios. Abierto a posiciones de ingeniería a tiempo completo, presenciales o híbridas, y a oportunidades remotas internacionales. Actualmente en Chile; busco apoyo del empleador para obtener el visado de trabajo correspondiente y reubicarme.
+- **Preferencia de equipo:** entornos de ingeniería en inglés y equipos de producto internacionales.
 - **Portafolio basado en evidencia:** el código sensible de clientes permanece privado; los casos públicos demuestran arquitectura, comportamiento implementado y controles de ingeniería.
 
 **[LinkedIn →](https://www.linkedin.com/in/prog-eflores) · [Caso de ingeniería FDR →](evidence/fdr.md) · [Perfil profesional →](https://crohnozlabs.cl/enrique-flores)**
