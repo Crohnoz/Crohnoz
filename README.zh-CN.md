@@ -5,6 +5,10 @@
   <img src="brand/assets/github-banner.svg" alt="Enrique Flores · Software Developer · Product & Systems · Crohnoz Labs" width="100%" />
 </picture>
 
+**全栈软件工程师 · Python 后端开发 · 应用型人工智能**
+
+**现居智利 · 优先考虑赴日本或中国工作 · 寻求雇主协助办理工作签证及搬迁**
+
 <br/><br/>
 
 <a href="evidence/fdr.md"><img src="brand/assets/cta-fdr-case.svg" width="280" alt="Open FDR engineering case study" /></a>
@@ -13,13 +17,32 @@
 
 <br/><br/>
 
-**[English](README.md) · [Español](README.es.md) · 中文**
+**[English](README.md) · [日本語](README.ja.md) · 简体中文 · [Español](README.es.md)**
 
-[Crohnoz Labs](https://crohnozlabs.cl) · [专业资料](https://crohnozlabs.cl/enrique-flores) · [品牌系统](brand/README.md)
+[LinkedIn](https://www.linkedin.com/in/prog-eflores) · [Crohnoz Labs](https://crohnozlabs.cl) · [专业资料](https://crohnozlabs.cl/enrique-flores) · [公开工程案例](evidence/README.md)
 
 </div>
 
 **Enrique Flores** — **Crohnoz Labs** 软件开发者。`@Crohnoz` 是 GitHub 技术身份；Crohnoz Labs 是机构品牌。
+
+---
+
+## 招聘概览
+
+我专注于面向真实业务场景的全栈软件开发、Python 后端工程、业务自动化及人工智能应用。
+
+`Python` · `Django / DRF` · `PostgreSQL` · `React` · `REST APIs` · `Docker` · `Linux` · `CI/CD` · `pytest` · `RBAC`
+
+- **目标岗位：** 全栈软件工程师、Python 后端工程师、Django 开发工程师、软件工程师、应用型人工智能与自动化工程师。
+- **开发经历：** GitHub 自 2023 年 7 月起有可查的开发活动，涵盖基础学习、独立项目和产品工程。公开案例展示已实现的系统；有偿职业经历单独说明。
+- **国际求职：** 优先考虑中国和日本的全职现场或混合办公岗位，也接受国际远程机会。目前居住在智利，希望雇主协助办理合法工作签证及搬迁。
+- **团队偏好：** 使用英语沟通的工程团队与国际化产品团队。
+- **工程实践：** 需求分析 → 领域建模 → 实现 → 测试 → 部署 → 运营；公开案例保护客户敏感代码和数据。
+
+**[LinkedIn](https://www.linkedin.com/in/prog-eflores) · [FDR 工程案例](evidence/fdr.md) · [租赁运营工程案例](evidence/rental-operations.md)**
+
+
+*本简体中文版为方便招聘人员阅读而提供的翻译，不代表本人具备中文工作能力。*
 
 ---
 
