@@ -5,6 +5,10 @@
   <img src="brand/assets/github-banner.svg" alt="Enrique Flores · Software Developer · Product & Systems · Crohnoz Labs" width="100%" />
 </picture>
 
+**Full-Stack Software Engineer · Python Backend · Applied AI**
+
+**Based in Chile · Open to relocation to Japan and China · Seeking employer-sponsored work authorization**
+
 <br/><br/>
 
 <a href="evidence/fdr.md"><img src="brand/assets/cta-fdr-case.svg" width="280" alt="Open FDR engineering case study" /></a>
@@ -13,7 +17,7 @@
 
 <br/><br/>
 
-**[ES](README.es.md) · EN · [中文](README.zh-CN.md)**
+**English · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md)**
 
 [LinkedIn](https://www.linkedin.com/in/prog-eflores) · [Crohnoz Labs](https://crohnozlabs.cl) · [Professional Profile](https://crohnozlabs.cl/enrique-flores) · [Public Evidence](evidence/README.md)
 
@@ -29,13 +33,25 @@
 
 `Python` · `Django / DRF` · `PostgreSQL` · `React` · `REST APIs` · `Docker` · `Linux` · `CI/CD` · `pytest` · `RBAC` · `Automation` · `Applied AI`
 
-- **Best-fit roles:** Python Backend Engineer, Django Developer, Full Stack Engineer, Software Engineer, Automation Engineer.
+- **Target roles:** Full-Stack Software Engineer, Python Backend Engineer, Django Developer, Software Engineer, and Applied AI / Automation Engineer.
+- **Development history:** documented GitHub activity since July 2023, spanning foundational coursework, independent software projects, and product engineering. Public case studies show implemented work; paid professional experience is represented separately.
 - **Delivery profile:** requirements → domain modeling → implementation → testing → deployment → operation.
 - **Work context:** real-world systems across healthcare, commerce, public-sector workflows and infrastructure.
-- **Availability:** open to remote and Chile-based software engineering opportunities.
+- **International availability:** Japan and China are my priority destinations. Open to full-time onsite or hybrid engineering roles and international remote opportunities. Seeking employer support for the appropriate work visa and relocation; currently based in Chile.
+- **Team preference:** English-speaking engineering environments and international product teams.
 - **Evidence-first portfolio:** sensitive client code remains private; public case studies demonstrate architecture, implemented behavior and engineering controls.
 
 **[LinkedIn →](https://www.linkedin.com/in/prog-eflores) · [FDR engineering case →](evidence/fdr.md) · [Professional profile →](https://crohnozlabs.cl/enrique-flores)**
+
+---
+
+## Selected engineering evidence
+
+| Case | Engineering focus | Evidence |
+|---|---|---|
+| FDR | Domain integrity, booking workflows, privacy boundaries, staging and regression testing | [Case study](evidence/fdr.md) · [Safe live demo](https://crohnozlabs.cl/demos/fdr-centro-podologico) |
+| Rental Operations | Financial rules, payment traceability, settlement workflows and database authorization | [Case study](evidence/rental-operations.md) · [Public repository](https://github.com/Crohnoz/Crohnoz-Rental-Ops) |
+| Product R&D | Product discovery, operational workflows and accessibility | [Evidence library](evidence/README.md) |
 
 ---
 
